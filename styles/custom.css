@@ -1,0 +1,49 @@
+/* helper | Tailwind CSS */
+.w-\[120px\] {
+  width: 120px;
+}
+.w-\[100px\] {
+  width: 100px;
+}
+
+/* select currency instrument */
+.instrument-elm-shadow {
+  position: fixed;
+  width: 100vw;
+  height: 100vh;
+  top: 0;
+  left: 0;
+  transition: all 0.2s ease;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+#instrument-select-content-exchange {
+  position: absolute;
+  min-width: 320px;
+}
+#instrument-select-content-exchange .list-group {
+  max-height: 400px;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+
+/* tradingview chart */
+.tradingview-widget-wrap {
+  display: grid;
+  min-height: 360px;
+  /* opacity: 0; */
+}
+#tradingview_chart {
+  width: 100%;
+  height: 100%;
+}
+
+/* markets, funds */
+.markets-stats,
+.funds-list {
+  /* overscroll-behavior: contain; */
+}
+.markets-stats .stat-row:hover .col-pair,
+.markets-stats .stat-row:hover .col-price,
+.markets-stats .stat-row:hover .col-change {
+  color: rgb(79, 70, 229);
+}
